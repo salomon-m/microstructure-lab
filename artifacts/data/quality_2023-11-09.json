@@ -1,0 +1,59 @@
+{
+  "date": "2023-11-09",
+  "symbol": "BTCUSDT",
+  "source": "Binance USD-M Futures public data (data.binance.vision)",
+  "bookTicker_prefix_bytes": 52428800,
+  "raw_csv_bytes": {
+    "bookTicker": 417025468,
+    "aggTrades": 175662181,
+    "bookDepth": 1595693,
+    "metrics": 30995
+  },
+  "events": {
+    "bookTicker_updates_used": 4429253,
+    "bookTicker_discarded_events": 0,
+    "bookTicker_archive_segments": 1,
+    "aggTrades": 2647443,
+    "bookDepth_rows": 28800,
+    "metrics_rows": 288
+  },
+  "bookTicker_archive_note": "Archive rows were sorted by (transaction_time, update_id), de-duplicated and split at gaps > 120s; the longest contiguous segment was used. Disjoint end-of-day fragments present in some prefix archives were excluded to keep targets and rolling windows strictly intraday.",
+  "bars_rows": 27615,
+  "window_start": "2023-11-09T00:05:00+00:00",
+  "window_end": "2023-11-09T07:45:14+00:00",
+  "window_hours": 7.67,
+  "quote_seconds_coverage": 0.999964176965789,
+  "mean_updates_per_second": 158.67496596689833,
+  "max_quote_age_sec": 0.0,
+  "stale_quote_frac_gt5s": 0.0,
+  "crossed_events": 0,
+  "zero_spread_frac": 0.0,
+  "mean_spread_bps": 0.03096308521499581,
+  "median_spread_bps": 0.027398498835850056,
+  "p99_spread_bps": 0.02809913983620741,
+  "trade_second_coverage": 0.9983342386384212,
+  "trades_per_second_mean": 22.257251493753394,
+  "volume_btc": 185740.701,
+  "notional_usd": 6759108233.41448,
+  "buy_volume_frac": 0.5232321374731971,
+  "depth_snapshot_seconds": 921,
+  "depth_band_coverage": 1.0,
+  "depth_max_age_sec": 40.0,
+  "kline_cross_check": {
+    "available": true,
+    "merged_minutes": 461,
+    "corr_mid_vs_close": 0.9999980122396717,
+    "mean_abs_diff_bps": 0.030148563722608386
+  },
+  "warmup_seconds_dropped": 300,
+  "feature_nan_frac": {
+    "ofi_norm": 0.0,
+    "micro_dev_bps": 0.0,
+    "depth_imb_1": 0.0,
+    "tfi": 0.0
+  },
+  "mid_min": 35571.149999999994,
+  "mid_max": 36874.95,
+  "built_at": "2026",
+  "build_seconds": 4.5
+}

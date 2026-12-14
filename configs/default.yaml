@@ -1,0 +1,42 @@
+# MICROSTRUCTURE LAB — default research configuration
+# Loaded by mlab.config.load_config(). Every key is optional; omitted keys use
+# the dataclass defaults in mlab/config.py.
+
+symbol: BTCUSDT
+bar_sec: 1
+
+# Horizons used by the main grid and sensitivity sweep. The primary horizon is
+# the one used for the headline model and the execution simulation.
+horizons_sec: [1, 5, 30, 60]
+primary_horizon_sec: 5
+
+# Purged chronological validation:
+#   train | gap | validation | gap | test
+# gap = horizon + embargo_sec to prevent target windows straddling a boundary.
+embargo_sec: 60
+train_frac: 0.65
+val_frac: 0.15
+test_frac: 0.20
+
+# Circular block bootstrap for IC confidence intervals (block = 60 seconds).
+bootstrap_reps: 500
+block_len_sec: 60
+rng_seed: 20240102
+n_walk_forward_folds: 5
+
+# Binance USD-M perpetual VIP0 fee schedule. Funding is the baseline
+# 0.010% / 8h in basis points, charged pro-rata over the holding period.
+fees:
+  maker_fee_bps: 2.0
+  taker_fee_bps: 5.0
+  funding_rate_8h_bps: 1.0
+
+# Execution simulation assumptions. All are explicit and stressed in the
+# dashboard; none is calibrated to a live trading record.
+execution:
+  latency_sec: 1.0          # signal known at end of t, first possible fill at t+1
+  extra_slippage_bps: 0.0   # additional pain beyond spread + impact
+  impact_coef: 0.5          # bps per sqrt(participation)
+  order_notional_usd: 100000.0
+  allow_short: true
+  entry_threshold_bps: 0.0

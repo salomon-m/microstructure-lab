@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026",
+  "run_id": "2026",
+  "markdown": "reports/research_report.md",
+  "pdf": "reports/research_report.pdf",
+  "figures": [
+    {
+      "id": "price_spread",
+      "title": "Mid-price and relative spread",
+      "path": "artifacts/figures/fig_price_spread.png",
+      "caption": "1-second mid-price and quoted relative spread for the first real-data period."
+    },
+    {
+      "id": "model_comparison",
+      "title": "Model and feature-set comparison",
+      "path": "artifacts/figures/fig_model_comparison.png",
+      "caption": "Chronological test-block Spearman information coefficient across models."
+    },
+    {
+      "id": "ic_horizon",
+      "title": "Information decay across horizons",
+      "path": "artifacts/figures/fig_ic_horizon.png",
+      "caption": "Out-of-sample IC with block-bootstrap confidence intervals by horizon."
+    },
+    {
+      "id": "ofi_deciles",
+      "title": "OFI deciles and forward returns",
+      "path": "artifacts/figures/fig_ofi_deciles.png",
+      "caption": "Monotonicity check: average future mid-price change by OFI decile on the test block."
+    },
+    {
+      "id": "equity_curve",
+      "title": "Simulated net equity curve (taker costs)",
+      "path": "artifacts/figures/fig_equity_curve.png",
+      "caption": "Hypothetical simulated results after fees, spread, latency and impact; not actual trading results."
+    },
+    {
+      "id": "regimes",
+      "title": "Regime analysis",
+      "path": "artifacts/figures/fig_regimes.png",
+      "caption": "IC by volatility, depth, spread and historical period on the test block."
+    },
+    {
+      "id": "walk_forward",
+      "title": "Walk-forward validation",
+      "path": "artifacts/figures/fig_walk_forward.png",
+      "caption": "Each fold trains on all data before the test block (with purge gap) and tests on the next block."
+    },
+    {
+      "id": "cost_sensitivity",
+      "title": "Cost sensitivity",
+      "path": "artifacts/figures/fig_cost_sensitivity.png",
+      "caption": "Mean net PnL per trade of the simulated taker strategy as fees and latency vary."
+    },
+    {
+      "id": "negative_controls",
+      "title": "Negative-control distributions",
+      "path": "artifacts/figures/fig_negative_controls.png",
+      "caption": "Permuted targets and synthetic null data centre on zero; the synthetic alternative confirms power."
+    }
+  ],
+  "summary": {
+    "total_runtime_sec": 206.8,
+    "n_configs": 120,
+    "bh_significant_configs": 67,
+    "n_configs_q_below_010": 72,
+    "best_by_horizon": {
+      "1": {
+        "id": "micro|hgb_reg|h1",
+        "val_ic": 0.4660150776121881,
+        "test_ic": 0.2132932301036473
+      },
+      "5": {
+        "id": "micro|lasso|h5",
+        "val_ic": 0.32718505563049666,
+        "test_ic": 0.1038935076404907
+      },
+      "30": {
+        "id": "depth|lasso|h30",
+        "val_ic": 0.09251277567927993,
+        "test_ic": -0.014493779612991984
+      },
+      "60": {
+        "id": "micro|hgb_reg|h60",
+        "val_ic": 0.07944665501494569,
+        "test_ic": 0.028135833197247398
+      }
+    },
+    "walk_forward_trades_ridge_positive_folds": 5,
+    "walk_forward_trades_ridge_folds": 5,
+    "cross_period_trades_ridge_positive_share": 1.0,
+    "headline": {
+      "best_config": "micro|lasso|h5",
+      "best_feature_set": "micro",
+      "best_model": "lasso",
+      "best_val_ic": 0.32718505563049666,
+      "best_test_ic": 0.1038935076404907,
+      "best_test_ic_ci_low": 0.0771913642354543,
+      "best_test_ic_ci_high": 0.13101843435183905,
+      "best_test_p_value": 0.002,
+      "ofi_ridge_test_ic": 0.07827175571190073,
+      "ofi_ridge_test_p": 0.002,
+      "headline_net_bps_per_trade": -12.18628079748437,
+      "headline_gross_bps_per_trade": -0.04263097313159795,
+      "headline_net_sharpe_per_trade": -1.8419236606331284,
+      "headline_net_sharpe": -4625.832765787845,
+      "headline_all_in_cost_bps": 12.189748115107498,
+      "headline_breakeven_fee_bps": null,
+      "deflated_sharpe_ratio": 5.627316183187171e-227,
+      "pbo": 0.5142857142857142
+    }
+  },
+  "verdict": {
+    "statistically_significant_prediction": true,
+    "bh_significant_configs": 67,
+    "economically_positive_after_costs": false,
+    "best_feature_set": "micro",
+    "best_model": "lasso",
+    "best_test_ic_spearman": 0.1038935076404907,
+    "best_test_ic_ci": [
+      0.0771913642354543,
+      0.13101843435183905
+    ],
+    "best_test_p_value": 0.002,
+    "ofi_only_ridge_test_ic": 0.07827175571190073,
+    "headline_net_bps_per_trade": -12.18628079748437,
+    "headline_net_sharpe": -4625.832765787845,
+    "deflated_sharpe_ratio": 5.627316183187171e-227,
+    "pbo": 0.5142857142857142,
+    "cross_period_trades_ridge_positive_share": 1.0,
+    "walk_forward_positive_folds": [
+      5,
+      5
+    ],
+    "adversarial_validation_auc": 0.999786296875,
+    "conclusion": "Predictive information is statistically detectable in the test block, but does not survive the baseline taker cost model (fees, spread and impact). The Deflated Sharpe Ratio is near zero, so there is no statistical evidence of positive risk-adjusted performance once the number of trials is accounted for. PBO is high, meaning the validation-selected configuration is not reliably the best out of sample."
+  }
+}

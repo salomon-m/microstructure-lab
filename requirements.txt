@@ -1,0 +1,15 @@
+# MICROSTRUCTURE LAB — tested environment (Python 3.13)
+numpy>=2.0
+pandas>=2.2
+pyarrow>=16.0
+scipy>=1.13
+scikit-learn>=1.5
+statsmodels>=0.14
+matplotlib>=3.9
+plotly>=5.22
+streamlit>=1.40
+pyyaml>=6.0
+requests>=2.31
+reportlab>=4.2
+Pillow>=10.0
+pytest>=8.0

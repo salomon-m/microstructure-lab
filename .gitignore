@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Raw Binance archives are large and public; rebuild with scripts/build_dataset.py
+data/raw/
+
+# Logs and local runtime output
+*.log
+artifacts/*.log
+.streamlit/secrets.toml
+
+# Runtime duplicates; canonical run artifacts are committed
+artifacts/experiments/*_latest.parquet
+
+# Temporary files
+*.tmp

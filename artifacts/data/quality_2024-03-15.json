@@ -1,0 +1,59 @@
+{
+  "date": "2024-03-15",
+  "symbol": "BTCUSDT",
+  "source": "Binance USD-M Futures public data (data.binance.vision)",
+  "bookTicker_prefix_bytes": 52428800,
+  "raw_csv_bytes": {
+    "bookTicker": 436453575,
+    "aggTrades": 283004146,
+    "bookDepth": 1593724,
+    "metrics": 35603
+  },
+  "events": {
+    "bookTicker_updates_used": 4639865,
+    "bookTicker_discarded_events": 0,
+    "bookTicker_archive_segments": 1,
+    "aggTrades": 4265593,
+    "bookDepth_rows": 28800,
+    "metrics_rows": 288
+  },
+  "bookTicker_archive_note": "Archive rows were sorted by (transaction_time, update_id), de-duplicated and split at gaps > 120s; the longest contiguous segment was used. Disjoint end-of-day fragments present in some prefix archives were excluded to keep targets and rolling windows strictly intraday.",
+  "bars_rows": 13647,
+  "window_start": "2024-03-15T00:05:00+00:00",
+  "window_end": "2024-03-15T03:52:26+00:00",
+  "window_hours": 3.79,
+  "quote_seconds_coverage": 0.99992829999283,
+  "mean_updates_per_second": 332.70220851857164,
+  "max_quote_age_sec": 0.0,
+  "stale_quote_frac_gt5s": 0.0,
+  "crossed_events": 0,
+  "zero_spread_frac": 0.0,
+  "mean_spread_bps": 0.047574417771906026,
+  "median_spread_bps": 0.013966353656184526,
+  "p99_spread_bps": 0.9069664679202178,
+  "trade_second_coverage": 0.9975818861288195,
+  "trades_per_second_mean": 72.42698028870814,
+  "volume_btc": 175344.373,
+  "notional_usd": 12160605033.22168,
+  "buy_volume_frac": 0.45983291405650073,
+  "depth_snapshot_seconds": 455,
+  "depth_band_coverage": 1.0,
+  "depth_max_age_sec": 38.0,
+  "kline_cross_check": {
+    "available": true,
+    "merged_minutes": 228,
+    "corr_mid_vs_close": 0.9999992395693875,
+    "mean_abs_diff_bps": 0.048073982218683184
+  },
+  "warmup_seconds_dropped": 300,
+  "feature_nan_frac": {
+    "ofi_norm": 0.0,
+    "micro_dev_bps": 0.0,
+    "depth_imb_1": 0.0,
+    "tfi": 0.0
+  },
+  "mid_min": 66669.2,
+  "mid_max": 72499.95,
+  "built_at": "2026",
+  "build_seconds": 4.9
+}

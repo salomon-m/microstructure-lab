@@ -1,0 +1,55 @@
+[
+  {
+    "run_id": "2026",
+    "created_at": "2026",
+    "runtime_sec": 206.8,
+    "n_configs": 120,
+    "periods": [
+      "2023-11-09",
+      "2024-01-02",
+      "2024-02-13",
+      "2024-03-15"
+    ],
+    "horizons": [
+      1,
+      5,
+      30,
+      60
+    ],
+    "feature_sets": [
+      "baseline",
+      "ofi",
+      "micro",
+      "depth",
+      "trades"
+    ],
+    "models": [
+      "ols",
+      "ridge",
+      "lasso",
+      "logit",
+      "hgb_reg",
+      "hgb_cls"
+    ],
+    "headline": {
+      "best_config": "micro|lasso|h5",
+      "best_feature_set": "micro",
+      "best_model": "lasso",
+      "best_val_ic": 0.32718505563049666,
+      "best_test_ic": 0.1038935076404907,
+      "best_test_ic_ci_low": 0.0771913642354543,
+      "best_test_ic_ci_high": 0.13101843435183905,
+      "best_test_p_value": 0.002,
+      "ofi_ridge_test_ic": 0.07827175571190073,
+      "ofi_ridge_test_p": 0.002,
+      "headline_net_bps_per_trade": -12.18628079748437,
+      "headline_gross_bps_per_trade": -0.04263097313159795,
+      "headline_net_sharpe_per_trade": -1.8419236606331284,
+      "headline_net_sharpe": -4625.832765787845,
+      "headline_all_in_cost_bps": 12.189748115107498,
+      "headline_breakeven_fee_bps": null,
+      "deflated_sharpe_ratio": 5.627316183187171e-227,
+      "pbo": 0.5142857142857142
+    }
+  }
+]

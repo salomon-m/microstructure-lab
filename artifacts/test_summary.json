@@ -1,0 +1,440 @@
+{
+  "generated_at": "2026",
+  "command": "python -m pytest tests -q --tb=short --disable-warnings --junitxml=<tmp>/mlab_pytest_1797357129.xml",
+  "exit_code": 0,
+  "duration_sec": 6.06,
+  "totals": {
+    "collected": 53,
+    "passed": 53,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "tests": [
+    {
+      "id": "tests.test_controls_hawkes.test_synthetic_null_has_no_power_and_alternative_does",
+      "name": "test_synthetic_null_has_no_power_and_alternative_does",
+      "module": "tests.test_controls_hawkes",
+      "outcome": "passed",
+      "time_sec": 0.231,
+      "message": ""
+    },
+    {
+      "id": "tests.test_controls_hawkes.test_hawkes_recovers_self_excitation_and_intensity",
+      "name": "test_hawkes_recovers_self_excitation_and_intensity",
+      "module": "tests.test_controls_hawkes",
+      "outcome": "passed",
+      "time_sec": 0.111,
+      "message": ""
+    },
+    {
+      "id": "tests.test_controls_hawkes.test_event_time_hawkes_keeps_tied_timestamps",
+      "name": "test_event_time_hawkes_keeps_tied_timestamps",
+      "module": "tests.test_controls_hawkes",
+      "outcome": "passed",
+      "time_sec": 0.038,
+      "message": ""
+    },
+    {
+      "id": "tests.test_controls_hawkes.test_discrete_hawkes_recovers_parameters_and_intensity",
+      "name": "test_discrete_hawkes_recovers_parameters_and_intensity",
+      "module": "tests.test_controls_hawkes",
+      "outcome": "passed",
+      "time_sec": 0.189,
+      "message": ""
+    },
+    {
+      "id": "tests.test_controls_hawkes.test_hawkes_requires_enough_events",
+      "name": "test_hawkes_requires_enough_events",
+      "module": "tests.test_controls_hawkes",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_data_io.test_timestamp_units",
+      "name": "test_timestamp_units",
+      "module": "tests.test_data_io",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_data_io.test_datetime_to_seconds_is_timezone_safe",
+      "name": "test_datetime_to_seconds_is_timezone_safe",
+      "module": "tests.test_data_io",
+      "outcome": "passed",
+      "time_sec": 0.004,
+      "message": ""
+    },
+    {
+      "id": "tests.test_data_io.test_agg_trades_aggressor_sign_and_aggregation",
+      "name": "test_agg_trades_aggressor_sign_and_aggregation",
+      "module": "tests.test_data_io",
+      "outcome": "passed",
+      "time_sec": 0.037,
+      "message": ""
+    },
+    {
+      "id": "tests.test_data_io.test_bookticker_segment_selection_and_ofi",
+      "name": "test_bookticker_segment_selection_and_ofi",
+      "module": "tests.test_data_io",
+      "outcome": "passed",
+      "time_sec": 0.022,
+      "message": ""
+    },
+    {
+      "id": "tests.test_data_io.test_book_depth_pivot",
+      "name": "test_book_depth_pivot",
+      "module": "tests.test_data_io",
+      "outcome": "passed",
+      "time_sec": 0.005,
+      "message": ""
+    },
+    {
+      "id": "tests.test_execution.test_cost_identities_and_monotonicity",
+      "name": "test_cost_identities_and_monotonicity",
+      "module": "tests.test_execution",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_execution.test_taker_simulation_accounting",
+      "name": "test_taker_simulation_accounting",
+      "module": "tests.test_execution",
+      "outcome": "passed",
+      "time_sec": 0.024,
+      "message": ""
+    },
+    {
+      "id": "tests.test_execution.test_taker_latency_and_fees_reduce_net",
+      "name": "test_taker_latency_and_fees_reduce_net",
+      "module": "tests.test_execution",
+      "outcome": "passed",
+      "time_sec": 0.143,
+      "message": ""
+    },
+    {
+      "id": "tests.test_execution.test_maker_variant_is_labelled_optimistic",
+      "name": "test_maker_variant_is_labelled_optimistic",
+      "module": "tests.test_execution",
+      "outcome": "passed",
+      "time_sec": 0.004,
+      "message": ""
+    },
+    {
+      "id": "tests.test_execution.test_impact_calibration_output",
+      "name": "test_impact_calibration_output",
+      "module": "tests.test_execution",
+      "outcome": "passed",
+      "time_sec": 0.016,
+      "message": ""
+    },
+    {
+      "id": "tests.test_execution.test_config_defaults_are_realistic",
+      "name": "test_config_defaults_are_realistic",
+      "module": "tests.test_execution",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_features.test_all_feature_sets_are_finite_on_synthetic",
+      "name": "test_all_feature_sets_are_finite_on_synthetic",
+      "module": "tests.test_features",
+      "outcome": "passed",
+      "time_sec": 0.001,
+      "message": ""
+    },
+    {
+      "id": "tests.test_features.test_feature_definitions_match_identities",
+      "name": "test_feature_definitions_match_identities",
+      "module": "tests.test_features",
+      "outcome": "passed",
+      "time_sec": 0.001,
+      "message": ""
+    },
+    {
+      "id": "tests.test_features.test_targets_are_strictly_forward",
+      "name": "test_targets_are_strictly_forward",
+      "module": "tests.test_features",
+      "outcome": "passed",
+      "time_sec": 0.001,
+      "message": ""
+    },
+    {
+      "id": "tests.test_features.test_no_lookahead_in_features",
+      "name": "test_no_lookahead_in_features",
+      "module": "tests.test_features",
+      "outcome": "passed",
+      "time_sec": 0.017,
+      "message": ""
+    },
+    {
+      "id": "tests.test_features.test_banded_depth_features",
+      "name": "test_banded_depth_features",
+      "module": "tests.test_features",
+      "outcome": "passed",
+      "time_sec": 0.008,
+      "message": ""
+    },
+    {
+      "id": "tests.test_features.test_all_horizons_available",
+      "name": "test_all_horizons_available",
+      "module": "tests.test_features",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_models.test_every_model_fits_and_predicts[ols]",
+      "name": "test_every_model_fits_and_predicts[ols]",
+      "module": "tests.test_models",
+      "outcome": "passed",
+      "time_sec": 0.012,
+      "message": ""
+    },
+    {
+      "id": "tests.test_models.test_every_model_fits_and_predicts[ridge]",
+      "name": "test_every_model_fits_and_predicts[ridge]",
+      "module": "tests.test_models",
+      "outcome": "passed",
+      "time_sec": 0.006,
+      "message": ""
+    },
+    {
+      "id": "tests.test_models.test_every_model_fits_and_predicts[lasso]",
+      "name": "test_every_model_fits_and_predicts[lasso]",
+      "module": "tests.test_models",
+      "outcome": "passed",
+      "time_sec": 0.007,
+      "message": ""
+    },
+    {
+      "id": "tests.test_models.test_every_model_fits_and_predicts[logit]",
+      "name": "test_every_model_fits_and_predicts[logit]",
+      "module": "tests.test_models",
+      "outcome": "passed",
+      "time_sec": 0.023,
+      "message": ""
+    },
+    {
+      "id": "tests.test_models.test_every_model_fits_and_predicts[hgb_reg]",
+      "name": "test_every_model_fits_and_predicts[hgb_reg]",
+      "module": "tests.test_models",
+      "outcome": "passed",
+      "time_sec": 0.708,
+      "message": ""
+    },
+    {
+      "id": "tests.test_models.test_every_model_fits_and_predicts[hgb_cls]",
+      "name": "test_every_model_fits_and_predicts[hgb_cls]",
+      "module": "tests.test_models",
+      "outcome": "passed",
+      "time_sec": 0.377,
+      "message": ""
+    },
+    {
+      "id": "tests.test_models.test_linear_coefficients_are_named",
+      "name": "test_linear_coefficients_are_named",
+      "module": "tests.test_models",
+      "outcome": "passed",
+      "time_sec": 0.004,
+      "message": ""
+    },
+    {
+      "id": "tests.test_models.test_classification_returns_continuous_score",
+      "name": "test_classification_returns_continuous_score",
+      "module": "tests.test_models",
+      "outcome": "passed",
+      "time_sec": 0.011,
+      "message": ""
+    },
+    {
+      "id": "tests.test_models.test_unknown_model_raises",
+      "name": "test_unknown_model_raises",
+      "module": "tests.test_models",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_orderbook.test_mid_spread_microprice_identities",
+      "name": "test_mid_spread_microprice_identities",
+      "module": "tests.test_orderbook",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_orderbook.test_queue_imbalance_bounds_and_sign",
+      "name": "test_queue_imbalance_bounds_and_sign",
+      "module": "tests.test_orderbook",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_orderbook.test_multi_level_imbalance_weights",
+      "name": "test_multi_level_imbalance_weights",
+      "module": "tests.test_orderbook",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_orderbook.test_ofi_bid_improvement_is_positive",
+      "name": "test_ofi_bid_improvement_is_positive",
+      "module": "tests.test_orderbook",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_orderbook.test_ofi_size_changes_when_prices_unchanged",
+      "name": "test_ofi_size_changes_when_prices_unchanged",
+      "module": "tests.test_orderbook",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_orderbook.test_ofi_initial_previous_state",
+      "name": "test_ofi_initial_previous_state",
+      "module": "tests.test_orderbook",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_orderbook.test_l2_book_updates_and_vwap",
+      "name": "test_l2_book_updates_and_vwap",
+      "module": "tests.test_orderbook",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_orderbook.test_l2_book_gap_detection_and_stale_updates",
+      "name": "test_l2_book_gap_detection_and_stale_updates",
+      "module": "tests.test_orderbook",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_orderbook.test_l2_insufficient_depth_returns_nan",
+      "name": "test_l2_insufficient_depth_returns_nan",
+      "module": "tests.test_orderbook",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_report_app.test_format_helpers",
+      "name": "test_format_helpers",
+      "module": "tests.test_report_app",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_report_app.test_dashboard_source_compiles",
+      "name": "test_dashboard_source_compiles",
+      "module": "tests.test_report_app",
+      "outcome": "passed",
+      "time_sec": 0.016,
+      "message": ""
+    },
+    {
+      "id": "tests.test_report_app.test_required_paths_and_launchers_exist",
+      "name": "test_required_paths_and_launchers_exist",
+      "module": "tests.test_report_app",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_report_app.test_dark_theme_and_portable_paths",
+      "name": "test_dark_theme_and_portable_paths",
+      "module": "tests.test_report_app",
+      "outcome": "passed",
+      "time_sec": 0.007,
+      "message": ""
+    },
+    {
+      "id": "tests.test_report_app.test_latest_run_artifact_has_required_sections",
+      "name": "test_latest_run_artifact_has_required_sections",
+      "module": "tests.test_report_app",
+      "outcome": "passed",
+      "time_sec": 0.006,
+      "message": ""
+    },
+    {
+      "id": "tests.test_report_app.test_markdown_report_builds_from_real_artifact",
+      "name": "test_markdown_report_builds_from_real_artifact",
+      "module": "tests.test_report_app",
+      "outcome": "passed",
+      "time_sec": 0.006,
+      "message": ""
+    },
+    {
+      "id": "tests.test_validation.test_chronological_split_is_purged",
+      "name": "test_chronological_split_is_purged",
+      "module": "tests.test_validation",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_validation.test_walk_forward_folds_do_not_leak",
+      "name": "test_walk_forward_folds_do_not_leak",
+      "module": "tests.test_validation",
+      "outcome": "passed",
+      "time_sec": 0.0,
+      "message": ""
+    },
+    {
+      "id": "tests.test_validation.test_leave_one_period_out_expands",
+      "name": "test_leave_one_period_out_expands",
+      "module": "tests.test_validation",
+      "outcome": "passed",
+      "time_sec": 0.003,
+      "message": ""
+    },
+    {
+      "id": "tests.test_validation.test_forecast_metrics_on_known_relation",
+      "name": "test_forecast_metrics_on_known_relation",
+      "module": "tests.test_validation",
+      "outcome": "passed",
+      "time_sec": 0.002,
+      "message": ""
+    },
+    {
+      "id": "tests.test_validation.test_block_bootstrap_detects_signal",
+      "name": "test_block_bootstrap_detects_signal",
+      "module": "tests.test_validation",
+      "outcome": "passed",
+      "time_sec": 0.028,
+      "message": ""
+    },
+    {
+      "id": "tests.test_validation.test_sharpe_and_dsr_shapes",
+      "name": "test_sharpe_and_dsr_shapes",
+      "module": "tests.test_validation",
+      "outcome": "passed",
+      "time_sec": 0.004,
+      "message": ""
+    },
+    {
+      "id": "tests.test_validation.test_pbo_on_noise_is_high_and_on_dominant_config_is_low",
+      "name": "test_pbo_on_noise_is_high_and_on_dominant_config_is_low",
+      "module": "tests.test_validation",
+      "outcome": "passed",
+      "time_sec": 0.028,
+      "message": ""
+    }
+  ],
+  "output_tail": ".....................................................                    [100%]\n53 passed in 4.92s\n"
+}
